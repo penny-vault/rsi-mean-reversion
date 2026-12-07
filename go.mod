@@ -2,7 +2,7 @@ module github.com/penny-vault/rsi-mean-reversion
 
 go 1.26.0
 
-require github.com/penny-vault/pvbt v0.15.1
+require github.com/penny-vault/pvbt v0.16.0
 
 require (
 	github.com/ClickHouse/ch-go v0.76.0 // indirect
